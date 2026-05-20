@@ -1,0 +1,272 @@
+﻿≡ƒº¬ Testing ML Models
+
+================================================================================
+
+≡ƒôÜ 1. TRAINING MODELS
+
+≡ƒñû Training ML models...
+Processing 25 transactions
+Epoch 0, Loss: 120351.44
+Epoch 100, Loss: 130123.60
+Epoch 200, Loss: 311497.64
+Epoch 300, Loss: 406344.35
+Epoch 400, Loss: 245702.58
+Epoch 500, Loss: 62753.60
+Epoch 600, Loss: 138871.61
+Epoch 700, Loss: 122257.53
+Epoch 800, Loss: 17143.17
+Epoch 900, Loss: 140261.40
+Γ£à Expense Predictor trained
+Trained on 25 transactions
+Vocabulary size: 29
+Categories: groceries, transportation, food, salary, utilities, entertainment, shopping, healthcare
+Γ£à Category Classifier trained
+Anomaly detector trained on 25 transactions
+Categories analyzed: 7
+Γ£à Anomaly Detector trained
+Budget recommender trained
+Categories analyzed: 7
+Average monthly income: 3500
+Γ£à Budget Recommender trained
+≡ƒÄë All ML models trained successfully!
+Training Result: {
+  "success": true,
+  "message": "ML models trained successfully",
+  "modelsInfo": {
+    "expensePredictor": {
+      "trained": true,
+      "dataPoints": 22,
+      "avgExpense": 127.79,
+      "accuracy": 0
+    },
+    "categoryClassifier": {
+      "trained": true,
+      "totalDocuments": 25,
+      "vocabularySize": 29,
+      "categories": [
+        "groceries",
+        "transportation",
+        "food",
+        "salary",
+        "utilities",
+        "entertainment",
+        "shopping",
+        "healthcare"
+      ],
+      "categoryCounts": {
+        "groceries": 5,
+        "transportation": 3,
+        "food": 7,
+        "salary": 1,
+        "utilities": 2,
+        "entertainment": 3,
+        "shopping": 3,
+        "healthcare": 1
+      }
+    },
+    "anomalyDetector": {
+      "categoriesTracked": 7,
+      "categoryBaselines": {
+        "groceries": {
+          "mean": 87.1,
+          "stdDev": 5.0635955604688645,
+          "count": 5,
+          "min": 80,
+          "max": 95,
+          "avgFrequency": 9,
+          "frequencyStdDev": 2.5495097567963922
+        },
+        "transportation": {
+          "mean": 47.666666666666664,
+          "stdDev": 2.0548046676563256,
+          "count": 3,
+          "min": 45,
+          "max": 50,
+          "avgFrequency": 15,
+          "frequencyStdDev": 0
+        },
+        "food": {
+          "mean": 25.284285714285716,
+          "stdDev": 26.517687820527243,
+          "count": 7,
+          "min": 4.5,
+          "max": 75,
+          "avgFrequency": 5.833333333333333,
+          "frequencyStdDev": 1.863389981249825
+        },
+        "utilities": {
+          "mean": 90,
+          "stdDev": 30,
+          "count": 2,
+          "min": 60,
+          "max": 120,
+          "avgFrequency": 0,
+          "frequencyStdDev": 0
+        },
+        "entertainment": {
+          "mean": 20.326666666666668,
+          "stdDev": 10.660832779645103,
+          "count": 3,
+          "min": 9.99,
+          "max": 35,
+          "avgFrequency": 4.5,
+          "frequencyStdDev": 4.5
+        },
+        "shopping": {
+          "mean": 590,
+          "stdDev": 643.5837163881635,
+          "count": 3,
+          "min": 120,
+          "max": 1500,
+          "avgFrequency": 9,
+          "frequencyStdDev": 8
+        },
+        "healthcare": {
+          "mean": 45,
+          "stdDev": 0,
+          "count": 1,
+          "min": 45,
+          "max": 45,
+          "avgFrequency": 0,
+          "frequencyStdDev": 0
+        }
+      },
+      "globalMean": 117.14,
+      "globalStdDev": 291.08,
+      "threshold": 2.5
+    },
+    "budgetRecommender": {
+      "categoriesTracked": 7,
+      "avgMonthlyIncome": 3500,
+      "hasSeasonalData": true,
+      "categories": [
+        "groceries",
+        "transportation",
+        "food",
+        "utilities",
+        "entertainment",
+        "shopping",
+        "healthcare"
+      ]
+    }
+  }
+}
+
+================================================================================
+
+≡ƒôê 2. EXPENSE PREDICTIONS
+
+Predictions for next 7 days:
+Total Predicted: $88705.23
+Average Daily: $12672.18
+
+Daily Breakdown:
+  2025-12-11: $9410.50
+  2025-12-12: $11106.82
+  2025-12-13: $12803.15
+  2025-12-14: $11301.70
+  2025-12-15: $12998.03
+  2025-12-16: $14694.35
+  2025-12-17: $16390.68
+
+================================================================================
+
+≡ƒÅ╖∩╕Å  3. CATEGORY SUGGESTION
+
+Description: "Lunch at restaurant"
+Amount: $28.50
+
+Recommended Category: food
+Confidence: 70%
+
+Probabilities:
+  food: 70%
+  groceries: 8%
+  transportation: 5%
+  entertainment: 5%
+  shopping: 5%
+
+================================================================================
+
+ΓÜá∩╕Å  4. ANOMALY DETECTION
+
+Is Anomaly: false
+Anomaly Score: 0
+Risk Level: LOW
+
+================================================================================
+
+≡ƒÆí 5. SPENDING INSIGHTS
+
+Period: Last 30 days
+Total Spent: $2324.98
+Average Daily Spending: $77.50
+Transaction Count: 17
+
+Trend: INCREASING by 483%
+
+Top Spending Categories:
+  1. shopping: $1770.00 (76%)
+  2. groceries: $255.00 (11%)
+  3. transportation: $98.00 (4%)
+  4. food: $96.00 (4%)
+  5. entertainment: $60.98 (3%)
+
+================================================================================
+
+≡ƒÆ░ 6. BUDGET RECOMMENDATIONS
+
+Strategy: Moderate
+Total Monthly Budget: $1260.68
+Recommended Savings: $1050.00
+
+Category Budgets (Top 5):
+  shopping: $907.50 (0% confidence)
+  utilities: $99.00 (67% confidence)
+  groceries: $96.25 (94% confidence)
+  transportation: $52.80 (96% confidence)
+  healthcare: $49.50 (100% confidence)
+
+Personalized Recommendations:
+  1. [WARNING] You're spending 200% more than usual on entertainment
+     ΓåÆ Consider reducing entertainment spending to 20.33 this month
+  2. [WARNING] You're spending 280% more than usual on food
+     ΓåÆ Consider reducing food spending to 25.28 this month
+  3. [WARNING] You're spending 106% more than usual on transportation
+     ΓåÆ Consider reducing transportation spending to 47.67 this month
+  4. [WARNING] You're spending 200% more than usual on shopping
+     ΓåÆ Consider reducing shopping spending to 590 this month
+  5. [WARNING] You're spending 193% more than usual on groceries
+     ΓåÆ Consider reducing groceries spending to 87.1 this month
+  6. [INFO] No utilities expenses recorded in the last 30 days
+     ΓåÆ Make sure to track all essential expenses
+  7. [INFO] No rent expenses recorded in the last 30 days
+     ΓåÆ Make sure to track all essential expenses
+  8. [INFO] No housing expenses recorded in the last 30 days
+     ΓåÆ Make sure to track all essential expenses
+
+================================================================================
+
+≡ƒôè 7. COMPREHENSIVE ANALYSIS
+
+Generated At: 2025-12-11T04:44:59.374Z
+User ID: test-user-123
+
+Model Statistics:
+  - Expense Predictor: Γ£à Trained
+  - Category Classifier: Γ£à Trained
+  - Anomaly Detector: 7 categories tracked
+  - Budget Recommender: 7 categories tracked
+
+≡ƒÜ¿ Recent Anomalies Detected: 3
+  1. Gas - $48
+     Risk: HIGH, Score: 78
+  2. Coffee - $6
+     Risk: MEDIUM, Score: 46
+  3. Restaurant Lunch - $25
+     Risk: HIGH, Score: 66
+
+================================================================================
+
+Γ£à All tests completed!
+
